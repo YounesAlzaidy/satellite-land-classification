@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+data/
+models/
+checkpoints/
+uploads/
+*.pth
+*.keras
+*.safetensors
+*.joblib
+*.csv
+*.pdf
+*.log
